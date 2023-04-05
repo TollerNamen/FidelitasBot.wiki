@@ -10,3 +10,5 @@
 ### 3.) Enter the the file path in your system into the "tokenFile" variable in Config.kt
 
 ### 4.) Select to run "Main.kt" in Intellij Idea
+
+## Setup without an IDE: Coming soon
