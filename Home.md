@@ -3,7 +3,7 @@
 
 ### 1.) Clone the repo:
 
-```git clone https://github.com/TollerNamen/FidelitasBot```
+ ```git clone https://github.com/TollerNamen/FidelitasBot```
 
 ### 2.) Create a text file and put your token into it (Warning: For git commits you should create the file outside of the project directory to ensure that the token is not publicly accessible)
 
