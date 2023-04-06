@@ -59,3 +59,21 @@ Don't forget to import your command like this:
 // Your command function here:
 import commands.example
 ```
+
+## Add your Command in the `Help.kt` class!
+
+Now you can decide to add your command to the "Available Commands"-list with a short explanation about the command!
+
+```kotlin
+    val embedBuilder = EmbedBuilder()
+        .setTitle("Available Commands")
+                           // Add your command into the list of the description
+        .setDescription("""
+            • **/about**
+              Explanation about a project
+            • **/help**
+              Shows Available Commands
+            • **/statistics**
+              Statistics about a user or the server
+        """.trimIndent())
+        .setColor(embedColor)```
