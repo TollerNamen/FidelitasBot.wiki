@@ -78,4 +78,5 @@ Now you can decide to add your command to the "Available Commands"-list with a s
             • **/example**
               This is a github example
         """.trimIndent())
-        .setColor(embedColor)```
+        .setColor(embedColor)
+```
