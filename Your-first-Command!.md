@@ -75,5 +75,7 @@ Now you can decide to add your command to the "Available Commands"-list with a s
               Shows Available Commands
             • **/statistics**
               Statistics about a user or the server
+            • **/example**
+              This is a github example
         """.trimIndent())
         .setColor(embedColor)```
