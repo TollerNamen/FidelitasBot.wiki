@@ -65,4 +65,5 @@ val guildIds: List<String> = listOf("832328391347666964")
 // set this to true to update and add the commands to the guild for one successful start
 // because you don't need the commands multiple times in Discord!
 val addCommandsToGuild = false
-val embedColor = Color(0x040791)```
+val embedColor = Color(0x040791)
+```
