@@ -1,3 +1,7 @@
+## Forword
+
+All of the following instructions to create a commandin the project are all for good practice and made to fit with the centralised EventListener. When pulling a request, following syntax is heavily preferred. If this syntax isnt followed, it can lead to disruptions with the overall design of the code.
+
 ## Create the command-handling function in a new kotlin class.
 
 All command-classes are in the `commands` directory.
