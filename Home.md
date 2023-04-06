@@ -24,7 +24,7 @@ git clone https://github.com/TollerNamen/FidelitasBot
 
 ## Setup without an IDE:
 
-1.) Clone the repo:
+1.) Clone the repository:
 
 ```
 git clone https://github.com/TollerNamen/FidelitasBot
