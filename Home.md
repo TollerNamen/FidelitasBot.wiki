@@ -1,4 +1,4 @@
-# Welcome to the FidelitasBot wiki!
+# Welcome to the Fidelitas wiki!
 ## Setup with Intellij Idea (should work with Eclipse too)
 
 1.) Clone the repo:
