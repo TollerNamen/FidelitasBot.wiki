@@ -10,7 +10,9 @@ Obtain the token and save it in some text file in your system.
 
 1.) Clone the repository:
 
-```git clone https://github.com/TollerNamen/FidelitasBot```
+```
+git clone https://github.com/TollerNamen/FidelitasBot
+```
 
 2.) If you didn't already: Create a text file and put your token into it (Warning: For git commits you should create the file outside of the project directory to ensure that the token is not publicly accessible).
 
@@ -24,7 +26,9 @@ Obtain the token and save it in some text file in your system.
 
 1.) Clone the repo:
 
-```git clone https://github.com/TollerNamen/FidelitasBot```
+```
+git clone https://github.com/TollerNamen/FidelitasBot
+```
 
 2.) If you didn't already: Create a text file and put your token into it (Warning: For git commits you should create the file outside of the project directory to ensure that the token is not publicly accessible)
 
