@@ -1,6 +1,6 @@
 ## Create the command-handling function in a new kotlin class.
 
-All Commands are in the `commands` directory.
+All command-classes are in the `commands` directory.
 
 __For Example:__ This is in a fictional file (for demonstration) called "Example.kt" in the `commands` package
 
