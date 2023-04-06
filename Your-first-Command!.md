@@ -5,7 +5,7 @@ Example: This is in a file in the `commands` package
 ```kotlin
 // this package is exclusively for commands
 package commands
-// here are your imports
+// here are all of your imports
 import net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEvent
 // your function for the command
 fun example(event: SlashCommandInteractionEvent)
