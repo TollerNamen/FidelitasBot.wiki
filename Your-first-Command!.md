@@ -1,5 +1,3 @@
-# Add a command
-
 ## Create the command-handling function in a new kotlin class.
 
 Example: This is in a file in the `commands` package
