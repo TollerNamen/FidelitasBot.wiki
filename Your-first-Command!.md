@@ -14,7 +14,7 @@ fun example(event: SlashCommandInteractionEvent)
 }
 ```
 
-## Register Your Command in the CommandHandler class
+## Register Your Command in the `CommandHandler.kt` class
 
 First, add your SlashCommand in this list. so that it can be added to your guilds:
 
