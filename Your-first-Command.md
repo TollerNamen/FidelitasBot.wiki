@@ -120,3 +120,33 @@ The Discord API doesnt allow for multiple programs accessing a discord bot accou
 
 ## Setup of .py or .js file and making it executable with kotlin
 
+For the setup you need to follow all steps from above on how to add a command in kotin to the project. If you are done make your executable JS or python file in the `PythonAndJS` directory, this is where your python or JS code is. Then we need to do the following in your kotlin command file:
+
+```kotlin
+package commands
+
+import net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEvent
+// import the integrate here
+import pyAndJsIntegrater
+
+fun pythonTest(event: SlashCommandInteractionEvent)
+{
+    // You need to enter the 'event' object, then your executable name and if you need, some arguments in the third parameter
+    pyAndJsIntegrater(event, "pythonTest.py", null)
+    // For more Discord API interaction, you would need to execute kotlin code after the function here
+}
+```
+
+After that, let's have a look at your .js or .py file:
+
+In the `PythonAndJS` directory, we have the `pythonTest.py` file with the following content:
+
+```python
+print("title: this is a test title, description: a test description")
+```
+
+Your file needs to output a string to the console like this: `title: YourTitleValue, description: YourDescriptionValue` This is needed, so that the kotlin function can parse the output and send it as an embed to discord.
+
+## More Discord-API-Interaction
+
+For more Discord-API-Interaction, we would need to go back to using kotlin for now. Don't worry if you are not a kotlin developer, as using JDA is pretty easy and basic and you won't need to add really much more, as you might have done some complicated code in your trustworthy languages.
