@@ -132,6 +132,7 @@ import pyAndJsIntegrater
 fun pythonTest(event: SlashCommandInteractionEvent)
 {
     // You need to enter the 'event' object, then your executable name and if you need, some arguments in the third parameter
+    // This function executes your js or python file and retrives and sends the output of that file to Discord as a response
     pyAndJsIntegrater(event, "pythonTest.py", null)
     // For more Discord API interaction, you would need to execute kotlin code after the function here
 }
