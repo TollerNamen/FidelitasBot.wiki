@@ -116,7 +116,7 @@ Now you can decide to add your command to the "Available Commands"-list with a s
 
 ## Foreword
 
-The Discord API doesnt allow for multiple programs accessing a discord bot account with the same token simultaneously. Therefor uses Fidelitas a Python and Javascript Integrater, which allows for sending an embed. This does limit the ability to interact with the Discord API but allows for accessing databases, other API's. The functionality will maybe increase further in the future, nut for now we have to work with these possibilities.
+The Discord API doesnt allow for multiple programs accessing a discord bot account with the same token simultaneously. Therefor uses Fidelitas a Python and Javascript Integrater, which allows for sending making a discord embed with a title and description and sending it to discord. This does limit the ability to interact with the Discord API but allows for accessing databases, other API's. The functionality will maybe increase further in the future, nut for now we have to work with these possibilities.
 
 ## Setup of .py or .js file and making it executable with kotlin
 
