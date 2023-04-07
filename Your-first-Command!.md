@@ -1,3 +1,5 @@
+# Kotlin
+
 ## Forword
 
 The following instructions to create a command include good practices and made to fit with the centralised EventListener. JDA is not uniformly documented, but instructions on how to use it with Java are on their [GitHub](https://github.com/DV8FromTheWorld/JDA) page. Information on using Interactions can be found on the [JDA-Wiki](https://jda.wiki/using-jda/interactions/) for both Java and Kotlin. There are also [JDA-Docs](https://ci.dv8tion.net/job/JDA5/javadoc/) like this one, however they're only for Java. This project contains the dependencies of the [MinnDevelopment/jda-ktx JDA-Kotlin Interface](https://github.com/MinnDevelopment/jda-ktx) if you want to make use of it. Commands are commonly made in this project with the following instructions:
