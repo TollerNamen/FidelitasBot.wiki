@@ -149,4 +149,4 @@ Your file needs to output a string to the console like this: `title: YourTitleVa
 
 ## More Discord-API-Interaction
 
-For more Discord-API-Interaction, we would need to go back to using kotlin for now. Don't worry if you are not a kotlin developer, as using JDA is pretty easy and basic and you won't need to add really much more, as you might have done some complicated code in your trustworthy languages.
+For more Discord-API-Interaction, we would need to go back to using kotlin for now. Don't worry if you are not a kotlin developer, as using JDA is pretty easy and basic and you won't need to add really much more, as you might have done all the complicated code in your trustworthy languages.
