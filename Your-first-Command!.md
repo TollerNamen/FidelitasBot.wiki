@@ -66,6 +66,29 @@ Don't forget to import your command like this:
 import commands.example
 ```
 
+### If you have a SubCommand in your command:
+
+It is planned to built subcommands. (like the `statistics` command using a string-option with choices) If you want to implement such command, feel free to create create a function like the statistics function:
+
+```kotlin
+    private fun statisticSubCommand()
+    {   // the subCommandName is the name of the first option for the subcommand
+        when (subCommandName)
+        {
+            "user" -> {memberstats(event)}
+            "server" -> {}
+            else -> {errorMessage("Error: This Subcommand does not seem to exist.")}
+        }
+    }
+```
+
+As commands with their subcommands are in their own package (as for every subcommand a own class is used) in the `commands` package you need to import them into the `CommandHandler.kt` like this:
+
+```kotlin
+// Your command functions here:
+import commands.stats.memberstats
+```
+
 ## Add your Command in the `Help.kt` class!
 
 Now you can decide to add your command to the "Available Commands"-list with a short explanation about the command!
