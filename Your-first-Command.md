@@ -70,7 +70,7 @@ import commands.example
 
 ### If you have a SubCommand in your command:
 
-It is planned to built subcommands. (like the `statistics` command using a string-option with choices) If you want to implement such command, feel free to create create a function like the statistics function:
+It is planned to built subcommands (like the `statistics` command using a string-option with choices) If you want to implement such command, feel free to create create a function like the statistics function:
 
 ```kotlin
     private fun statisticSubCommand()
