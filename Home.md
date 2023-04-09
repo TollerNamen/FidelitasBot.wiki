@@ -70,7 +70,7 @@ import java.io.File
 val tokenFile = File("/home/admindavid/IdeaProjects/Token/FidelitasToken.txt")
 // Add your guild id in this list
 val guildIds: List<String> = listOf("832328391347666964")
-// set this to true to update and add the commands to the guild for one successful start
+// set "addCommandsToGuild" this to true to update and add the commands to the guild for one successful start
 // because you don't need to add the commands to the guilds every time you restart the project in Discord!
 val addCommandsToGuild = false
 val embedColor = Color(0x040791)
