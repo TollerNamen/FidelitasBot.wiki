@@ -120,7 +120,7 @@ The Discord API doesnt allow for multiple programs accessing a discord bot accou
 
 ## Setup of .py or .js file and making it executable with kotlin
 
-For the setup you need to follow all steps from above on how to add a command in kotin to the project. If you are done make your executable JS or python file in the `PythonAndJS` directory, this is where your python or JS code is. Then we need to do the following in your kotlin command file:
+For the setup you need to follow all steps from above on how to add a command in kotin to the project. But first read through here, because we can actually skip a step! If you are done make your executable JS or python file in the `PythonAndJS` directory, this is where your python or JS code is. Then we need to do the following in your kotlin command file:
 
 ```kotlin
 package commands
@@ -137,6 +137,20 @@ fun pythonTest(event: SlashCommandInteractionEvent)
     // For more Discord API interaction, you would need to execute kotlin code after the function here
 }
 ```
+### Automatic Command files construction shell script
+
+`makeCmd.sh` shell script is now available. It creates your kotlin command class file automatically:
+
+Make sure, it has permissions to execute:
+
+```bash
+./makeCmd.sh exampleCommand null ExampleCommand.py
+```
+First Argument: commandName, MUST begin with a lower case letter.
+
+Second Argument: null (in kotlin and keyword for undefined value) are your program argument if you use one it must be in quotation marks like: `"programargument"`
+
+Third Argument: ExampleCommand.py, Filename of your python or javascript file
 
 After that, let's have a look at your .js or .py file:
 
