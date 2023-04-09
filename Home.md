@@ -4,6 +4,10 @@ Create a Discord Application and Bot following these instructions on the [JDA-Wi
 
 Obtain the token and save it in some text file in your system.
 
+# System Requirements
+
+Your system needs a python interpreter, nodejs, opnjdk-17 and kotlin installed, to run the project without any issues.
+
 # Setup the Fidelitas project
 
 ## Setup with Intellij Idea (should work with Eclipse too)
