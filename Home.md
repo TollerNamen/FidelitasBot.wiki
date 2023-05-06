@@ -65,7 +65,7 @@ Then right click onto a server icon and choose "Copy Server ID", and there you h
 
 ![Screenshot from 2023-04-06 17-29-42](https://user-images.githubusercontent.com/96446895/230426964-a8f8636d-f952-473a-84e6-a40114daa264.png)
 
-## Finally add the SlashCommands by configuring `Config.kt`:
+## Finally add the SlashCommands by configuring `Config.kt` in the Kotlin-JDA code:
 
 ```kotlin
 import java.awt.Color
