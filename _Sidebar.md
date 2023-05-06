@@ -8,4 +8,4 @@
 ### Contributing
 * [Adding Commands in the kotlin-JDA-project](https://github.com/TollerNamen/FidelitasBot/wiki/Contributing#kotlin-jda)
 
-* [Introducing a new language to the project](https://github.com/TollerNamen/FidelitasBot/wiki/Your-first-Command-(not-updated)#python-and-javascript)
+* [Introducing a new language to the project](https://github.com/TollerNamen/FidelitasBot/wiki/Contributing#introducing-a-new-language-to-the-project)
