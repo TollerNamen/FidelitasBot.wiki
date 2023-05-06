@@ -1,4 +1,4 @@
-# Kotlin
+# Kotlin-JDA
 
 ## Forword
 
