@@ -6,7 +6,7 @@ Obtain the token and save it in some text file in your system.
 
 # System Requirements
 
-Your system needs a python interpreter, nodejs, opnjdk-17 and kotlin installed, to run the project without any issues.
+Your system needs opnjdk-17 and kotlin installed, to run the project without any issues.
 
 # Setup the Fidelitas project
 
@@ -20,11 +20,13 @@ git clone https://github.com/TollerNamen/FidelitasBot
 
 2.) If you didn't already: Create a text file and put your token into it (Warning: For git commits you should create the file outside of the project directory to ensure that the token is not publicly accessible).
 
-3.) Open the directory of the project in Intellij Idea.
+3.) Open the subdirectory of `gateway-provider` and `kotlin` in Intellij Idea.
 
-4.) Enter the the file path in your system into the "tokenFile" variable in Config.kt.
+4.) Enter the the file path in your system into the "tokenFile" variable in `Config.kt` in the Kotlin-JDA code and in `ApplicationConfiguration.kt` in the gateway-provider code
 
-5.) Select to run "Main.kt" in Intellij Idea.
+5.) First select to run the `FidelitasGatewayApplication.kt` class in Intellij Idea
+
+6.) Then select to run "Main.kt" in Intellij Idea in the Kotlin-JDA code
 
 ## Setup without an IDE:
 
@@ -36,9 +38,11 @@ git clone https://github.com/TollerNamen/FidelitasBot
 
 2.) If you didn't already: Create a text file and put your token into it (Warning: For git commits you should create the file outside of the project directory to ensure that the token is not publicly accessible)
 
-3.) Enter the the file path in your system into the "tokenFile" variable in Config.kt
+3.) Open the subdirectory of `gateway-provider` and `kotlin` in Intellij Idea.
 
-4.) Open the command line in the directory and enter:
+4.) Enter the the file path in your system into the "tokenFile" variable in `Config.kt` in the Kotlin-JDA code and in `ApplicationConfiguration.kt` in the gateway-provider code
+
+4.) Open the command line in the subdirectory of `gateway-provider` and `kotlin` in order and enter:
 
 On Linux Shell: ```./gradlew init```, ```./gradlew build``` and then ```./gradlew run```
 
