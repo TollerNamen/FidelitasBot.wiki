@@ -28,14 +28,18 @@ First, add your SlashCommand in this list. so that it can be added to your guild
 
 ```kotlin
 val cmds: List<CommandData> = listOf(
-    Commands.slash("statistics", "show statistics")
+    Commands.slash("info", "show statistics")
         .addOptions(
             OptionData(
                 OptionType.STRING, "subcommand",
                 "Pick an object to see its corresponding statistics",
                 true, false)
                 .addChoice("Server", "server")
-                .addChoice("User", "user")),
+                .addChoice("User", "user"),
+            OptionData(
+                OptionType.USER, "user", "pick a another user instead of yourself"
+            )
+        ),
     Commands.slash("help", "show all available commands"),
     Commands.slash("about", "show what the application is all about")
     // Your Command here:
