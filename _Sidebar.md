@@ -4,6 +4,6 @@
 * [Add all SlashCommands to your server](https://github.com/TollerNamen/FidelitasBot/wiki#add-all-slashcommands-to-your-server)
 
 ### Contributing
-* [Adding Commands in the kotlin-JDA-project](https://github.com/TollerNamen/FidelitasBot/wiki/Your-first-Command-(not-updated)#kotlin-jda)
+* [Adding Commands in the kotlin-JDA-project](https://github.com/TollerNamen/FidelitasBot/wiki/Contributing#kotlin-jda)
 
 * [Introducing a new language to the project](https://github.com/TollerNamen/FidelitasBot/wiki/Your-first-Command-(not-updated)#python-and-javascript)
