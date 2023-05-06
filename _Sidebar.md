@@ -1,6 +1,8 @@
 ### Get Started
 * [Setup your Discord Application](https://github.com/TollerNamen/FidelitasBot/wiki#setup-your-discord-application)
 
+* [Setup up the Fidelitas project](https://github.com/TollerNamen/FidelitasBot/wiki#setup-the-fidelitas-project)
+
 * [Add all SlashCommands to your server](https://github.com/TollerNamen/FidelitasBot/wiki#add-all-slashcommands-to-your-server)
 
 ### Contributing
