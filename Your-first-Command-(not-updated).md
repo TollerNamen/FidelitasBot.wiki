@@ -112,56 +112,44 @@ Now you can decide to add your command to the "Available Commands"-list with a s
         .setColor(embedColor)
 ```
 
-# Python and Javascript
+# Introducing a new language to the project
+## Requirements
+To contribute to the **FidelitasBot** Project in a new language, you can use any discord-api-warpper-library of your choice! The only requirement is, that it can connect to the custom gateway-provider, so with this url: `ws://localhost:3000/fidelitas/gate`.
+## The first step of a new language-introduction
+To introduce a new language to the project, you can make a new directory called after the language, like the `kotlin` directory. In that directory is your code structure.
+## Adding SlashCommands
+As far as I understand the Discord-API, all interaction-components that need to be registered on a guild (SlashCommands, ContextMenus, etc.) can be only be added with one request, meaning that only one client can register commands. Therefor to add such interaction-component, you have to rely on modifying the Kotlin-JDA source code, even though you are not familiar with kotlin or jda. But it is pretty straight forward:
 
-## Foreword
-
-The Discord API doesnt allow for multiple programs accessing a discord bot account with the same token simultaneously. Therefor uses Fidelitas a Python and Javascript Integrater, which allows for sending making a discord embed with a title and description and sending it to discord. This does limit the ability to interact with the Discord API but allows for accessing databases, other API's. The functionality will maybe increase further in the future, nut for now we have to work with these possibilities.
-
-## Setup of .py or .js file and making it executable with kotlin
-
-For the setup you need to follow all steps from above on how to add a command in kotin to the project. But first read through here, because we can actually skip a step! If you are done make your executable JS or python file in the `PythonAndJS` directory, this is where your python or JS code is. Then we need to do the following in your kotlin command file:
-
+First, you need to navigate to the `GuildCommandSetup.kt` class with the following code snippet:
 ```kotlin
-package commands
-
-import net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEvent
-// import the integrate here
-import pyAndJsIntegrater
-
-fun pythonTest(event: SlashCommandInteractionEvent)
-{
-    // You need to enter the 'event' object, then your executable name and if you need, some arguments in the third parameter
-    // This function executes your js or python file and retrives and sends the output of that file to Discord as a response
-    pyAndJsIntegrater(event, "pythonTest.py", null)
-    // For more Discord API interaction, you would need to execute kotlin code after the function here
-}
+val cmds: List<CommandData> = listOf(
+    Commands.slash("info", "show statistics")
+        .addOptions(
+            OptionData(
+                OptionType.STRING, "subcommand",
+                "Pick an object to see its corresponding statistics",
+                true, false)
+                .addChoice("Server", "server")
+                .addChoice("User", "user"),
+            OptionData(
+                OptionType.USER, "user", "pick a another user instead of yourself"
+            )
+        ),
+    Commands.slash("help", "show all available commands"),
+    Commands.slash("about", "show what the application is all about")
+)
 ```
-### Automatic Command files construction shell script
-
-`makeCmd.sh` shell script is now available. It creates your kotlin command class file automatically:
-
-Make sure, it has permissions to execute:
-
-```bash
-./makeCmd.sh exampleCommand null ExampleCommand.py
+To create a SlashCommand, you need to add the following to such list:
+```kotlin
+Commands.slash("the slash-command-name", "slash-command-description")
 ```
-First Argument: commandName, MUST begin with a lower case letter.
-
-Second Argument: null (in kotlin and keyword for undefined value) are your program argument if you use one it must be in quotation marks like: `"programargument"`
-
-Third Argument: ExampleCommand.py, Filename of your python or javascript file
-
-### After that, let's have a look at your .js or .py file:
-
-In the `PythonAndJS` directory, we have the `pythonTest.py` file with the following content:
-
-```python
-print("title: this is a test title, description: a test description")
+To add an option, please rely on the following method:
+```kotlin
+Commands.slash("the slash-command-name", "slash-command-description")
+    .addOptions(OptionData(
+        OptionType.STRING/*OptionType-Name here, for example "STRING"*/, "option-name", "option-description",
+        /*Boolean for is the option required, here yes*/ true,
+        /*Boolean for if it should AutoFinish, here no, because that would conflict with choices*/ false)
+        .addChoice("choice-name", "choice-description") // Add a choice like this
+)
 ```
-
-Your file needs to output a string to the console like this: `title: YourTitleValue, description: YourDescriptionValue` This is needed, so that the kotlin function can parse the output and send it as an embed to discord.
-
-## More Discord-API-Interaction
-
-For more Discord-API-Interaction, we would need to go back to using kotlin for now. Don't worry if you are not a kotlin developer, as using JDA is pretty easy and basic and you won't need to add really much more, as you might have done all the complicated code in your trustworthy languages.
