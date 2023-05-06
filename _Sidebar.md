@@ -1,0 +1,9 @@
+## Get Started
+* [Setup your Discord Application](https://github.com/TollerNamen/FidelitasBot/wiki#setup-your-discord-application)
+
+* [Add all SlashCommands to your server](https://github.com/TollerNamen/FidelitasBot/wiki#add-all-slashcommands-to-your-server)
+
+## Contributing
+* [Adding Commands in the kotlin-JDA-project](https://github.com/TollerNamen/FidelitasBot/wiki/Your-first-Command-(not-updated)#kotlin)
+
+* [Introducing a new language to the project](https://github.com/TollerNamen/FidelitasBot/wiki/Your-first-Command-(not-updated)#python-and-javascript)
