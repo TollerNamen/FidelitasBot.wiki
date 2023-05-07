@@ -118,7 +118,7 @@ Now you can decide to add your command to the "Available Commands"-list with a s
 
 # Introducing a new language to the project
 ## Requirements
-To contribute to the **FidelitasBot** Project in a new language, you can use any discord-api-warpper-library of your choice! The only requirement is, that it can connect to the custom gateway-provider, so with this url: `ws://localhost:3000/fidelitas/gate`.
+To contribute to the **FidelitasBot** Project in a new language, you can use any discord-api-warpper-library of your choice! The only requirement is, that it can connect to the custom gateway-provider, so with this url: `ws://localhost:3000/fidelitas/gate`. This is needed, as discord only allows one client to connect to a bot account. The gateway-provider is the only connection to discord and handles all other clients. 
 ## The first step of a new language-introduction
 To introduce a new language to the project, you can make a new directory called after the language, like the `kotlin` directory. In that directory is your code structure.
 ## Adding SlashCommands
