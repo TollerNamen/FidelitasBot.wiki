@@ -46,7 +46,7 @@ git clone https://github.com/TollerNamen/FidelitasBot
 
 On Linux/ MacOS: `./gradlew init`, `./gradlew build` and then `./gradlew run` or rather `./gradlew bootRun` for the `gateway-provider`
 
-On Windows: `.\gradlew.bat init`, `.\gradlew.bat build` and then `.\gradlew.bat run` or rather `./gradlew bootRun` for the `gateway-provider`
+On Windows: `.\gradlew.bat init`, `.\gradlew.bat build` and then `.\gradlew.bat run` or rather `.\gradlew bootRun` for the `gateway-provider`
 
 Please notify the project admin if these instructions don't work.
 
