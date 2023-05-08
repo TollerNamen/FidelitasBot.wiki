@@ -44,9 +44,9 @@ git clone https://github.com/TollerNamen/FidelitasBot
 
 4.) Open the command line in the subdirectory of `gateway-provider` and `kotlin` in order and enter:
 
-On Linux Shell: ```./gradlew init```, ```./gradlew build``` and then ```./gradlew run```
+On Linux/ MacOS: `./gradlew init`, `./gradlew build` and then `./gradlew run` or rather `./gradlew bootRun` for the `gateway-provider`
 
-On Windows Shell: ```.\gradlew.bat init```, ```.\gradlew.bat build``` and then ```.\gradlew.bat run```
+On Windows: `.\gradlew.bat init`, `.\gradlew.bat build` and then `.\gradlew.bat run` or rather `./gradlew bootRun` for the `gateway-provider`
 
 Please notify the project admin if these instructions don't work.
 
