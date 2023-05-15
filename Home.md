@@ -53,7 +53,19 @@ Please notify the project admin if these instructions don't work.
 
 # Add all SlashCommands to your server
 
-## Obtain a guild id (Explanation: JDA-Keyword for a Discord server object)
+## In Discord
+
+To add all SlashCommands to your server just send a message mentioning (aka pinging) your discord application and setup (ignored case)
+
+![Screenshot from 2023-05-15 17-40-53](https://github.com/TollerNamen/FidelitasBot/assets/96446895/7576ec5c-92ae-440b-8248-94d5fe9f8c9c)
+
+When you click onto the button, it will disable itself and you will be sent a respond if it worked.
+
+![Screenshot from 2023-05-15 17-43-14](https://github.com/TollerNamen/FidelitasBot/assets/96446895/abd12aa1-a70e-46a6-b70f-c096c3151bc1)
+
+## In the Kotlin-JDA code
+
+### Obtain a guild id (Explanation: JDA-Keyword for a Discord server object)
 
 For that you need to become a Discord Developer:
 
